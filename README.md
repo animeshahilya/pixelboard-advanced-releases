@@ -8,5 +8,5 @@ here, so new versions can be found and downloaded without signing in.
   `PixelBoardAdvanced-<version>.apk` and its notes.
 
 PixelBoard Advanced is built on [PixelBoard](https://github.com/Akshayykadam/PixelBoard) by
-Akshay Kadam and stock Gboard. It needs an arm64 phone on Android 10 or later, and installs next
+Akshay Kadam and stock Gboard. It needs an arm64 phone on Android 12.1 or later, and installs next
 to Gboard and PixelBoard.
